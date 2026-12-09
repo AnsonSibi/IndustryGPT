@@ -1,0 +1,32 @@
+{
+  "kisanvaani": {
+    "raw": 22615,
+    "after_exact_dedup": 2109,
+    "after_length_filter": 1903,
+    "after_relevance_filter": 1903,
+    "final": 929
+  },
+  "mahesh2841": {
+    "raw": 5916,
+    "after_exact_dedup": 1686,
+    "after_length_filter": 1495,
+    "after_relevance_filter": 1493,
+    "final": 1463
+  },
+  "kcc": {
+    "raw": 109500,
+    "after_domain_filter": 22410,
+    "after_exact_dedup": 11493,
+    "after_length_filter": 9754,
+    "after_relevance_filter": 9628,
+    "final": 4724
+  },
+  "curated": {
+    "raw": 71,
+    "after_exact_dedup": 71,
+    "after_length_filter": 71,
+    "after_relevance_filter": 71,
+    "final": 71
+  },
+  "_leakage_moved_to_train": 95
+}

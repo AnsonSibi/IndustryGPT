@@ -1,0 +1,18 @@
+# Colab already ships torch, transformers, datasets, pandas, matplotlib, seaborn, scipy, scikit-learn
+torch
+transformers>=4.45
+peft>=0.13
+bitsandbytes>=0.43; platform_system == "Linux"
+accelerate
+datasets
+sentence-transformers
+scikit-learn
+rouge_score
+gradio>=4.40
+pandas
+pyarrow
+numpy
+scipy
+matplotlib
+seaborn
+nbformat

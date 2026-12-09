@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+checkpoints/
+.ipynb_checkpoints/
+.DS_Store
+# raw data is re-downloadable (python src/data_prep.py --download); keep it on Drive, not GitHub
+data/raw/
+# adapter weights: push to Hugging Face Hub / keep on Drive
+models/
+# files from the DeepFER project that are not part of IndustryGPT
+DeepFER_Submission.ipynb
+reports/
