@@ -1,18 +1,14 @@
-# Colab already ships torch, transformers, datasets, pandas, matplotlib, seaborn, scipy, scikit-learn
-torch
-transformers>=4.45
-peft>=0.13
-bitsandbytes>=0.43; platform_system == "Linux"
-accelerate
+# notebook (Colab already has torch, pandas, matplotlib, seaborn)
+transformers
 datasets
-sentence-transformers
-scikit-learn
+peft
+bitsandbytes
+accelerate
 rouge_score
-gradio>=4.40
+gradio
+# data preparation script (src/data_prep.py)
 pandas
 pyarrow
 numpy
-scipy
-matplotlib
-seaborn
-nbformat
+scikit-learn
+sentence-transformers
